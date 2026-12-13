@@ -142,7 +142,7 @@ function startFastnar() {
         ctx.strokeStyle = 'rgba(42,91,215,.25)'; ctx.lineWidth = 2;
         for (let k = 1; k <= 3; k++) { ctx.beginPath(); ctx.ellipse(MX, 168, 70, 14 + k * 14, 0, 0, Math.PI); ctx.stroke(); }
       }
-      horseshoe(ctx, MX, 18, near);
+      horseshoe(ctx, MX, 28, near);
       for (const it of items) {
         if (it.state === 'back') { it.x = lerp(it.x, it.hx, 0.2); it.y = lerp(it.y, it.hy, 0.2); if (Math.hypot(it.x - it.hx, it.y - it.hy) < 1) it.state = 'home'; }
         if (it.state === 'basket') { it.x = lerp(it.x, it.hx, 0.18); it.y = lerp(it.y, it.hy, 0.18); }
